@@ -1,0 +1,11 @@
+.btn{
+  text-decoration: none;
+    color: #fff;
+    padding: 10px 20px;        /* حجم الزر */
+    border: 1px solid #28a745; /* أخضر Bootstrap */
+    border-radius: 5px;
+    background-color: #28a745; /* أخضر */
+    
+  margin-left: 13%;
+  margin-top: 2%;
+}

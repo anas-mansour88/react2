@@ -1,0 +1,12 @@
+.image {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* لمحاذاة الصور في الوسط */
+    align-items: center;
+    gap: 20px; /* مسافة بين الصور */
+}
+
+.image img {
+    width: 30%;
+    /* لا حاجة display:flex على الصور */
+}

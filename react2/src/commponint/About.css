@@ -1,0 +1,41 @@
+.title{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+
+.title p{
+    width: 30%;
+    height: 40%;
+}
+
+.link {
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 20px;          /* أفقياً أكبر لزر أفضل */
+    border: 1px solid white;
+    border-radius: 5px;          /* حواف أكثر وضوحاً */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+      width: fit-content;  
+       margin: 0 auto;  
+    transition: all 0.3s ease;   /* تأثير سلس عند hover */
+}
+
+.link:hover {
+    background-color: white;     /* تغيير خلفية عند المرور */
+    color: #000;                 /* تغيير النص عند المرور */
+    cursor: pointer;             /* مؤشر اليد */
+}
+
+
+.a{
+    width: 100%;
+    height: 70%;
+    margin-top: 30px;
+    background-color: rgb(68, 179, 68);
+    
+}
